@@ -6,7 +6,7 @@
 
 <p align="center"> <img src="https://komarev.com/ghpvc/?username=Tusho7&label=Profile%20views&color=8A2BE2&style=plastic" alt="Tusho7"/> </p>
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=Tusho7" alt="Tusho7" /></a> </p>
+<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-trophies.vercel.app/?username=Tusho7&theme=radical&no-frame=true&no-bg=true&margin-w=4&column=7" alt="Tusho7" /></a> </p>
 
 My philosophy is simple: **Empathy > Technology.** I focus on the "why" before building the "what". My goal is to build high-performance web applications that deliver measurable results.
 
@@ -46,19 +46,19 @@ My philosophy is simple: **Empathy > Technology.** I focus on the "why" before b
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nextjs/nextjs-original.svg" alt="Next.js" width="40" height="40"/>
   </a>
   <a href="https://nodejs.org/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="Node.js" width="40" height="40"/>
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="40" height="40"/>
   </a>
   <a href="https://expressjs.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="Express.js" width="40" height="40"/>
+    <img src="https://cdn.simpleicons.org/express/white" alt="Express.js" width="40" height="40"/>
   </a>
   <a href="https://www.postgresql.org/" target="_blank" rel="noreferrer">
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="PostgreSQL" width="40" height="40"/>
   </a>
   <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="MongoDB" width="40" height="40"/>
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="40" height="40"/>
   </a>
   <a href="https://www.prisma.io/" target="_blank" rel="noreferrer">
-    <img src="https://www.prisma.io/images/favicon-32x32.png" alt="Prisma" width="40" height="40"/>
+    <img src="https://cdn.simpleicons.org/prisma/white" alt="Prisma" width="40" height="40"/>
   </a>
   <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer">
     <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="40" height="40"/>
@@ -92,6 +92,6 @@ My philosophy is simple: **Empathy > Technology.** I focus on the "why" before b
 </p>
 
 <p align="center">
-  <a href="https://github.com/Tusho7"><img alt="Sandro Tushurashvili's Github Stats" src="https://denvercoder1-github-readme-stats.vercel.app/api?username=Tusho7&show_icons=true&count_private=true&theme=react&border_color=7F3FBF&bg_color=0D1117&title_color=CDB4DB&icon_color=CDB4DB" height="192px" /></a>
-  <a href="https://github.com/Tusho7"><img alt="Sandro Tushurashvili's Top Languages" src="https://denvercoder1-github-readme-stats.vercel.app/api/top-langs/?username=Tusho7&langs_count=8&layout=compact&theme=react&border_color=7F3FBF&bg_color=0D1117&title_color=CDB4DB&icon_color=CDB4DB" height="192px" /></a>
+  <a href="https://github.com/Tusho7"><img alt="Sandro Tushurashvili's Github Stats" src="https://github-readme-stats.vercel.app/api?username=Tusho7&show_icons=true&count_private=true&theme=react&border_color=7F3FBF&bg_color=0D1117&title_color=CDB4DB&icon_color=CDB4DB" height="192px" /></a>
+  <a href="https://github.com/Tusho7"><img alt="Sandro Tushurashvili's Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tusho7&langs_count=8&layout=compact&theme=react&border_color=7F3FBF&bg_color=0D1117&title_color=CDB4DB&icon_color=CDB4DB" height="192px" /></a>
 </p>
