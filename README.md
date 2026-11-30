@@ -34,12 +34,14 @@ I'm a full stack engineer from **Tbilisi, Georgia** 🇬🇪. My philosophy is s
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,nodejs,express,py,postgres,mysql,mongodb,prisma,tailwind,styledcomponents,git,figma,postman&perline=9" alt="HTML, CSS, JavaScript, TypeScript, React, Next.js, Node.js, Express, Python, PostgreSQL, MySQL, MongoDB, Prisma, Tailwind CSS, styled-components, Git, Figma, Postman" />
+    <img src="https://skillicons.dev/icons?i=html,css,sass,js,ts,react,nextjs,tailwind,styledcomponents,nodejs,express,py,postgres,mysql,sqlite,mongodb,prisma,sequelize,vite,git,github,vscode,npm,vercel,figma,postman&perline=9" alt="HTML, CSS, Sass, JavaScript, TypeScript, React, Next.js, Tailwind CSS, styled-components, Node.js, Express, Python, PostgreSQL, MySQL, SQLite, MongoDB, Prisma, Sequelize, Vite, Git, GitHub, VS Code, npm, Vercel, Figma, Postman" />
   </a>
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL" />
+  <img src="https://img.shields.io/badge/WebSockets-4A4A55?style=for-the-badge&logoColor=white" alt="WebSockets" />
+  <img src="https://img.shields.io/badge/Framer%20Motion-0055FF?style=for-the-badge&logo=framer&logoColor=white" alt="Framer Motion" />
   <img src="https://img.shields.io/badge/PuTTY%20%2F%20SSH-1F2937?style=for-the-badge&logo=gnubash&logoColor=white" alt="PuTTY / SSH" />
   <img src="https://img.shields.io/badge/Claude%20AI-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude AI" />
 </p>
