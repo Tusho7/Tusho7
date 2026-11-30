@@ -34,8 +34,14 @@ I'm a full stack engineer from **Tbilisi, Georgia** 🇬🇪. My philosophy is s
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,nodejs,express,postgres,mongodb,prisma,tailwind,styledcomponents,git,figma,postman&perline=8" alt="HTML, CSS, JavaScript, TypeScript, React, Next.js, Node.js, Express, PostgreSQL, MongoDB, Prisma, Tailwind CSS, styled-components, Git, Figma, Postman" />
+    <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,nodejs,express,py,postgres,mysql,mongodb,prisma,tailwind,styledcomponents,git,figma,postman&perline=9" alt="HTML, CSS, JavaScript, TypeScript, React, Next.js, Node.js, Express, Python, PostgreSQL, MySQL, MongoDB, Prisma, Tailwind CSS, styled-components, Git, Figma, Postman" />
   </a>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL" />
+  <img src="https://img.shields.io/badge/PuTTY%20%2F%20SSH-1F2937?style=for-the-badge&logo=gnubash&logoColor=white" alt="PuTTY / SSH" />
+  <img src="https://img.shields.io/badge/Claude%20AI-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude AI" />
 </p>
 
 ## 📊 GitHub stats
