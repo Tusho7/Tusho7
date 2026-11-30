@@ -1,97 +1,56 @@
-<h1 align="center">Hi 👋, I'm Sandro Tushurashvili</h1>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8A2BE2,100:C77DFF&height=200&section=header&text=Sandro%20Tushurashvili&fontSize=46&fontColor=ffffff&fontAlignY=36&desc=Founder%20of%20CodeNovex%20%E2%80%A2%20Full%20Stack%20Engineer&descSize=18&descAlignY=56" width="100%" alt="Sandro Tushurashvili" />
 
 <p align="center">
-  <em>Founder of <strong>@CodeNovex</strong> | Full Stack Engineer who believes in solving <strong>business problems</strong>, not just writing code.</em>
-</p>
-
-<p align="center"> <img src="https://komarev.com/ghpvc/?username=Tusho7&label=Profile%20views&color=8A2BE2&style=plastic" alt="Tusho7"/> </p>
-
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-trophies.vercel.app/?username=Tusho7&theme=radical&no-frame=true&no-bg=true&margin-w=4&column=7" alt="Tusho7" /></a> </p>
-
-My philosophy is simple: **Empathy > Technology.** I focus on the "why" before building the "what". My goal is to build high-performance web applications that deliver measurable results.
-
----
-
-- 🚀 I'm currently building **CodeNovex** from the ground up, transforming ideas into digital assets.
-- 🛠️ My core stack is built around the JavaScript ecosystem: **React, Next.js, Node.js, TypeScript, and PostgreSQL.**
-- 🌱 I'm always learning and obsessed with finding faster, more scalable, and more reliable ways to build software.
-- 💼 While building my own company, I also maintain enterprise-level infrastructure at **JSC Telasi**.
-- 📫 Let's talk about your project or idea: **sandrotushurashvili7@gmail.com**
-
-<h2 align="center">Connect with me:</h2>
-<p align="center">
-  <a href="https://www.linkedin.com/in/sandro-tushurashvili/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="Sandro Tushurashvili LinkedIn" height="30" width="40" /></a>
-  <a href="https://www.facebook.com/SandrooTushurashvili" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="Sandro Tushurashvili Facebook" height="30" width="40" /></a>
-  <a href="https://www.instagram.com/sandrotushurashvili/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="Sandro Tushurashvili Instagram" height="30" width="40" /></a>
-</p>
-
-<h2 align="center">Stacks and Tools:</h2>
-<p align="center">
-  <a href="https://www.w3schools.com/html/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="HTML5" width="40" height="40"/>
-  </a>
-  <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="CSS3" width="40" height="40"/>
-  </a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="40" height="40"/>
-  </a>
-    <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="40" height="40"/>
-  </a>
-  <a href="https://reactjs.org/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="React" width="40" height="40"/>
-  </a>
-  <a href="https://nextjs.org/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nextjs/nextjs-original.svg" alt="Next.js" width="40" height="40"/>
-  </a>
-  <a href="https://nodejs.org/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="40" height="40"/>
-  </a>
-  <a href="https://expressjs.com/" target="_blank" rel="noreferrer">
-    <img src="https://cdn.simpleicons.org/express/white" alt="Express.js" width="40" height="40"/>
-  </a>
-  <a href="https://www.postgresql.org/" target="_blank" rel="noreferrer">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="PostgreSQL" width="40" height="40"/>
-  </a>
-  <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="40" height="40"/>
-  </a>
-  <a href="https://www.prisma.io/" target="_blank" rel="noreferrer">
-    <img src="https://cdn.simpleicons.org/prisma/white" alt="Prisma" width="40" height="40"/>
-  </a>
-  <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="40" height="40"/>
-  </a>
-  <a href="https://styled-components.com/" target="_blank" rel="noreferrer">
-    <img src="https://styled-components.com/logo.png" alt="Styled Components" width="40" height="40"/>
-  </a>
-  <a href="https://git-scm.com/" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="40" height="40"/>
-  </a>
-  <a href="https://www.figma.com/" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="Figma" width="40" height="40"/>
-  </a>
-    <a href="https://postman.com" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="Postman" width="40" height="40"/>
-  </a>
-</p>
-
-<h2 align="center">Statistics:</h2>
-
-<p align="center">
-  <a href="https://github.com/Tusho7">
-   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Tusho7&theme=radical&border=7F3FBF&background=0D1117" alt="Sandro Tushurashvili's GitHub streak"/>
+  <a href="https://codenovex.ge">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=C77DFF&center=true&vCenter=true&width=640&lines=I+don't+write+code+%E2%80%94+I+solve+business+problems.;Empathy+%3E+Technology.;The+%22why%22+before+the+%22what%22.;Building+CodeNovex+from+the+ground+up." alt="Typing intro" />
   </a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Tusho7">
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Tusho7&theme=radical" alt="Sandro Tushurashvili's GitHub Contribution"/>
-  </a>
+  <a href="https://codenovex.ge"><img src="https://img.shields.io/badge/CodeNovex-8A2BE2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="CodeNovex website" /></a>
+  <a href="https://www.linkedin.com/in/sandro-tushurashvili/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:sandrotushurashvili7@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://www.facebook.com/SandrooTushurashvili"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" /></a>
+  <a href="https://www.instagram.com/sandrotushurashvili/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Tusho7"><img alt="Sandro Tushurashvili's Github Stats" src="https://github-readme-stats.vercel.app/api?username=Tusho7&show_icons=true&count_private=true&theme=react&border_color=7F3FBF&bg_color=0D1117&title_color=CDB4DB&icon_color=CDB4DB" height="192px" /></a>
-  <a href="https://github.com/Tusho7"><img alt="Sandro Tushurashvili's Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tusho7&langs_count=8&layout=compact&theme=react&border_color=7F3FBF&bg_color=0D1117&title_color=CDB4DB&icon_color=CDB4DB" height="192px" /></a>
+  <img src="https://komarev.com/ghpvc/?username=Tusho7&label=Profile%20views&color=8A2BE2&style=flat-square" alt="Profile views" />
 </p>
+
+## 👋 About me
+
+I'm a full stack engineer from **Tbilisi, Georgia** 🇬🇪. My philosophy is simple: **Empathy > Technology.** I focus on the *why* before building the *what*, and I build high-performance web applications that deliver measurable results.
+
+| | |
+|---|---|
+| 🚀 **Now** | Building **[CodeNovex](https://codenovex.ge)** from the ground up, turning ideas into digital assets |
+| 💼 **Also** | Maintaining enterprise-level infrastructure at **JSC Telasi** |
+| 🛠️ **Core stack** | React · Next.js · Node.js · TypeScript · PostgreSQL |
+| 🌱 **Always** | Looking for faster, more scalable, more reliable ways to build software |
+| 📫 **Reach me** | [sandrotushurashvili7@gmail.com](mailto:sandrotushurashvili7@gmail.com), let's talk about your project or idea |
+
+## 🧰 Stack & tools
+
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,nodejs,express,postgres,mongodb,prisma,tailwind,styledcomponents,git,figma,postman&perline=8" alt="HTML, CSS, JavaScript, TypeScript, React, Next.js, Node.js, Express, PostgreSQL, MongoDB, Prisma, Tailwind CSS, styled-components, Git, Figma, Postman" />
+  </a>
+</p>
+
+## 📊 GitHub stats
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Tusho7&show_icons=true&count_private=true&include_all_commits=true&hide_border=true&bg_color=0D1117&title_color=C77DFF&icon_color=8A2BE2&text_color=C9D1D9&ring_color=8A2BE2" alt="GitHub stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tusho7&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=C77DFF&text_color=C9D1D9" alt="Top languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Tusho7&hide_border=true&background=0D1117&ring=8A2BE2&fire=C77DFF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=C77DFF&sideLabels=C9D1D9&dates=8B949E&stroke=30363D" alt="GitHub streak" />
+</p>
+
+<p align="center">
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Tusho7&theme=github_dark" alt="Contribution history" />
+</p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:C77DFF,100:8A2BE2&height=110&section=footer" width="100%" alt="" />
