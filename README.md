@@ -41,8 +41,8 @@ I'm a full stack engineer from **Tbilisi, Georgia** 🇬🇪. My philosophy is s
 ## 📊 GitHub stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Tusho7&show_icons=true&count_private=true&include_all_commits=true&hide_border=true&bg_color=0D1117&title_color=C77DFF&icon_color=8A2BE2&text_color=C9D1D9&ring_color=8A2BE2" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tusho7&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=C77DFF&text_color=C9D1D9" alt="Top languages" />
+  <img height="150" src="https://github-readme-stats.vercel.app/api?username=Tusho7&show_icons=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=C77DFF&icon_color=8A2BE2&text_color=C9D1D9&ring_color=8A2BE2" alt="GitHub stats" />
+  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tusho7&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=C77DFF&text_color=C9D1D9" alt="Top languages" />
 </p>
 
 <p align="center">
@@ -50,7 +50,7 @@ I'm a full stack engineer from **Tbilisi, Georgia** 🇬🇪. My philosophy is s
 </p>
 
 <p align="center">
-  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Tusho7&theme=github_dark" alt="Contribution history" />
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Tusho7&theme=dracula" alt="Contribution history" />
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:C77DFF,100:8A2BE2&height=110&section=footer" width="100%" alt="" />
