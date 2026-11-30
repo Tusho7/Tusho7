@@ -32,19 +32,14 @@ I'm a full stack engineer from **Tbilisi, Georgia** 🇬🇪. My philosophy is s
 
 ## 🧰 Stack & tools
 
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=html,css,sass,js,ts,react,nextjs,tailwind,styledcomponents,nodejs,express,py,postgres,mysql,sqlite,mongodb,prisma,sequelize,vite,git,github,vscode,npm,vercel,figma,postman&perline=9" alt="HTML, CSS, Sass, JavaScript, TypeScript, React, Next.js, Tailwind CSS, styled-components, Node.js, Express, Python, PostgreSQL, MySQL, SQLite, MongoDB, Prisma, Sequelize, Vite, Git, GitHub, VS Code, npm, Vercel, Figma, Postman" />
-  </a>
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL" />
-  <img src="https://img.shields.io/badge/WebSockets-4A4A55?style=for-the-badge&logoColor=white" alt="WebSockets" />
-  <img src="https://img.shields.io/badge/Framer%20Motion-0055FF?style=for-the-badge&logo=framer&logoColor=white" alt="Framer Motion" />
-  <img src="https://img.shields.io/badge/PuTTY%20%2F%20SSH-1F2937?style=for-the-badge&logo=gnubash&logoColor=white" alt="PuTTY / SSH" />
-  <img src="https://img.shields.io/badge/Claude%20AI-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude AI" />
-</p>
+| | |
+|:--|:--|
+| **Frontend** | <img height="32" src="https://skillicons.dev/icons?i=html,css,sass,js,ts,react,nextjs,tailwind,styledcomponents" alt="HTML, CSS, Sass, JavaScript, TypeScript, React, Next.js, Tailwind CSS, styled-components" /> |
+| **Backend** | <img height="32" src="https://skillicons.dev/icons?i=nodejs,express,py" alt="Node.js, Express, Python" /> |
+| **Databases & ORM** | <img height="32" src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,mongodb,prisma,sequelize" alt="PostgreSQL, MySQL, SQLite, MongoDB, Prisma, Sequelize" /> |
+| **DevOps & servers** | <img height="32" src="https://skillicons.dev/icons?i=linux,bash,vercel,npm" alt="Linux, Bash, Vercel, npm" /> |
+| **Tools** | <img height="32" src="https://skillicons.dev/icons?i=vite,git,github,vscode,figma,postman" alt="Vite, Git, GitHub, VS Code, Figma, Postman" /> |
+| **Also** | SQL · WebSockets · Framer Motion · PuTTY / SSH · Claude AI |
 
 ## 📊 GitHub stats
 
@@ -55,10 +50,6 @@ I'm a full stack engineer from **Tbilisi, Georgia** 🇬🇪. My philosophy is s
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=Tusho7&hide_border=true&background=0D1117&ring=8A2BE2&fire=C77DFF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=C77DFF&sideLabels=C9D1D9&dates=8B949E&stroke=30363D" alt="GitHub streak" />
-</p>
-
-<p align="center">
-  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Tusho7&theme=dracula" alt="Contribution history" />
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:C77DFF,100:8A2BE2&height=110&section=footer" width="100%" alt="" />
