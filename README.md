@@ -5,6 +5,7 @@
 </p>
 
 <p align="center">
+  <a href="https://sandrodev.vercel.app"><img src="https://img.shields.io/badge/Portfolio-21262D?style=for-the-badge&logo=vercel&logoColor=E6EDF3" alt="Portfolio" /></a>
   <a href="https://codenovex.ge"><img src="https://img.shields.io/badge/CodeNovex-21262D?style=for-the-badge&logo=googlechrome&logoColor=E6EDF3" alt="CodeNovex website" /></a>
   <a href="https://www.linkedin.com/in/sandro-tushurashvili/"><img src="https://img.shields.io/badge/LinkedIn-21262D?style=for-the-badge&logo=linkedin&logoColor=E6EDF3" alt="LinkedIn" /></a>
   <a href="mailto:sandrotushurashvili7@gmail.com"><img src="https://img.shields.io/badge/Email-21262D?style=for-the-badge&logo=gmail&logoColor=E6EDF3" alt="Email" /></a>
@@ -36,12 +37,21 @@ I'm a full stack engineer from **Tbilisi, Georgia**. My philosophy is simple: **
 | **Tools** | <img height="32" src="https://skillicons.dev/icons?i=vite,git,github,vscode,figma,postman" alt="Vite, Git, GitHub, VS Code, Figma, Postman" /> |
 | **Also** | SQL · WebSockets · Framer Motion · PuTTY / SSH · Claude AI |
 
-### GitHub stats
+### Featured work
 
-<p align="center">
-  <img height="150" src="https://github-readme-stats.vercel.app/api?username=Tusho7&show_icons=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=E6EDF3&icon_color=8B949E&text_color=C9D1D9&ring_color=E6EDF3" alt="GitHub stats" />
-  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tusho7&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=E6EDF3&text_color=C9D1D9" alt="Top languages" />
-</p>
+| Project | What it is | Built with |
+|:--|:--|:--|
+| **[STRIDE](https://stride-store-six.vercel.app)** | 3D sneaker store: spin and recolour every pair, server-priced checkout, admin analytics | React · Three.js · Express · Prisma · PostgreSQL |
+| **[Homiva](https://homiva-ge.vercel.app)** | Bilingual real estate marketplace for Georgia | Next.js · Supabase · PostgreSQL |
+| **[MatchLens](https://matchlens-chi.vercel.app)** | AI CV ↔ job matcher with gap analysis and cover letters | Next.js · Claude API |
+| **[Geo Build Construction](https://geobuildconstruction.ge)** | Client website built through CodeNovex, with a cost calculator | Next.js · TypeScript |
+| **[Pets Platform](https://pets-platform-rouge.vercel.app)** | Lost, found and street pets board for Georgia | React · Express · PostgreSQL |
+| **[Teacher's Dashboard](https://teachers-dashboard-theta.vercel.app)** | Students, schedules, attendance and revenue for tutors, live over WebSockets | React · Express · WebSockets |
+| **[Local Recommendations](https://local-recs-ten.vercel.app)** | Community guide to trusted places in Georgia | React · Express · PostgreSQL |
+
+<p align="center"><a href="https://sandrodev.vercel.app/#projects">See everything on my portfolio →</a></p>
+
+### Activity
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=Tusho7&hide_border=true&background=0D1117&ring=E6EDF3&fire=E6EDF3&currStreakNum=E6EDF3&sideNums=E6EDF3&currStreakLabel=E6EDF3&sideLabels=8B949E&dates=6E7681&stroke=30363D" alt="GitHub streak" />
